@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Men haqimda | Ibrat Portfoliosi</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <meta
+      name="description"
+      content="Ibratning shaxsiy portfoliosi: frontend loyihalari, ko'nikmalari va aloqa."
+    />
+    <script type="module" src="./script.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">Ibrat Portfoliosi</a>
+      <button id="menu" type="button" aria-label="Menyu" aria-expanded="false">
+        ☰
+      </button>
+      <nav>
+        <a href="index.html">Asosiy</a
+        ><a href="about.html" class="active" aria-current="page">Men haqimda</a
+        ><a href="contact.html">Kontakt</a>
+      </nav>
+      <a class="btn hire" href="contact.html">Meni yollang</a>
+    </header>
+    <main>
+      <h1>Men Haqimda</h1>
+      <p>
+        Toza va zamonaviy interfeyslar yaratishga intiluvchi dasturchi Ibrat
+        bilan tanishing.
+      </p>
+      <div class="grid wide">
+        <section class="card about">
+          <img src="men.jpeg" alt="Ibrat" />
+          <div>
+            <h2 class="accent">Ibrat</h2>
+            <small>FRONTEND DEVELOPER</small>
+            <p>
+              Salom! Men Ibratman. Oddiy, qulay va chiroyli veb-sahifalar
+              yaratishni yoqtiraman. Yangi texnologiyalarni o'rganib,
+              mahoratimni doimiy ravishda oshirib boraman.
+            </p>
+          </div>
+        </section>
+        <aside class="card soft">
+          <h2>♡ Mening qiziqishlarim</h2>
+          <div class="tags">
+            <span>Koding</span><span>O'qish</span><span>Musiqa</span
+            ><span>Sayohat</span>
+          </div>
+        </aside>
+        <section class="card">
+          <h2>&lt;/&gt; Texnik Bilimlarim</h2>
+          <p class="row"><b>HTML</b><span>Intermediate (80%)</span></p>
+          <progress max="100" value="80"></progress>
+          <p class="row"><b>CSS</b><span>Intermediate (75%)</span></p>
+          <progress max="100" value="75"></progress>
+          <p class="row"><b>JavaScript</b><span>Beginner (60%)</span></p>
+          <progress max="100" value="60"></progress>
+        </section>
+        <section class="card soft">
+          <h2 class="accent">Mini Funksiya: Belgilar sanovchi</h2>
+          <textarea
+            id="text"
+            rows="4"
+            placeholder="Xabaringizni shu yerga yozing..."
+            aria-label="Matn"
+          ></textarea>
+          <p class="row box">
+            Belgilar soni: <b class="accent" id="length">0</b>
+          </p>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <strong>Ibrat Portfolio</strong>
+      <p>© 2026 Portfolio. Barcha huquqlar himoyalangan.</p>
+      <p>
+        <a href="#top">Maxfiylik siyosati</a>
+        <a href="#top">Xizmat ko'rsatish shartlari</a>
+      </p>
+    </footer>
+  </body>
+</html>

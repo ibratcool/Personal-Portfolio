@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Asosiy | Ibrat Portfoliosi</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <meta
+      name="description"
+      content="Ibratning shaxsiy portfoliosi: frontend loyihalari, ko'nikmalari va aloqa."
+    />
+    <script type="module" src="./script.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">Ibrat Portfoliosi</a>
+      <button id="menu" type="button" aria-label="Menyu" aria-expanded="false">
+        ☰
+      </button>
+      <nav>
+        <a href="index.html" class="active" aria-current="page">Asosiy</a
+        ><a href="about.html">Men haqimda</a><a href="contact.html">Kontakt</a>
+      </nav>
+      <a class="btn hire" href="contact.html">Meni yollang</a>
+    </header>
+    <main>
+      <section class="card hero">
+        <img class="avatar" src="./assets/images/men.jpeg" alt="Ibrat" />
+        <div>
+          <h1>Ibrat</h1>
+          <p class="accent">Frontend Developer</p>
+          <p>
+            Men oddiy va foydali veb-saytlar yaratishni yoqtiraman. Yangi
+            narsalarni o'rganishga qiziqaman va amaliyot qilish orqali o'saman.
+          </p>
+          <a class="btn" href="#projects">Mening ishlarim</a>
+        </div>
+      </section>
+      <div class="grid half">
+        <section class="card" id="skills">
+          <h2>Men biladigan texnologiyalar</h2>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </section>
+        <section class="card" id="counter">
+          <h2>Mini funksiya: Counter</h2>
+          <div class="counter">
+            <output id="value" aria-live="polite">0</output>
+            <button id="dec" type="button" aria-label="Kamaytirish" disabled>
+              −
+            </button>
+            <button id="reset" type="button" disabled>Qaytarish</button>
+            <button id="inc" type="button" aria-label="Oshirish">+</button>
+          </div>
+        </section>
+      </div>
+      <section id="projects" class="projects">
+        <h2>So'nggi loyihalar</h2>
+        <div class="grid three">
+          <article class="card">
+            <h3>Portfolio sayt</h3>
+            <p>Uch sahifali responsive sayt.</p>
+            <a href="./about.html">Ko'rish</a>
+          </article>
+          <article class="card">
+            <h3>Counter</h3>
+            <p>Sonni oshirish va kamaytirish.</p>
+            <a href="#counter">Ko'rish</a>
+          </article>
+          <article class="card">
+            <h3>Belgilar sanovchi</h3>
+            <p>Matn uzunligini hisoblaydi.</p>
+            <a href="./about.html#text">Ko'rish</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <strong>Ibrat Portfolio</strong>
+      <p>© 2026 Portfolio. Barcha huquqlar himoyalangan.</p>
+      <p>
+        <a href="#top">Maxfiylik siyosati</a>
+        <a href="#top">Xizmat ko'rsatish shartlari</a>
+      </p>
+    </footer>
+  </body>
+</html>

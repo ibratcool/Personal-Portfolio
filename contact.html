@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontakt | Ibrat Portfoliosi</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <meta
+      name="description"
+      content="Ibratning shaxsiy portfoliosi: frontend loyihalari, ko'nikmalari va aloqa."
+    />
+    <script type="module" src="./script.js"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">Ibrat Portfoliosi</a>
+      <button id="menu" type="button" aria-label="Menyu" aria-expanded="false">
+        ☰
+      </button>
+      <nav>
+        <a href="index.html">Asosiy</a><a href="about.html">Men haqimda</a
+        ><a href="contact.html" class="active" aria-current="page">Kontakt</a>
+      </nav>
+      <a class="btn hire" href="contact.html">Meni yollang</a>
+    </header>
+    <main>
+      <h1 class="center">Men bilan bog'laning</h1>
+      <div class="grid contact">
+        <form class="card" id="form">
+          <label>Ism<input required placeholder="Ismingizni kiriting" /></label>
+          <label
+            >Email<input
+              type="email"
+              required
+              placeholder="Email manzilingizni kiriting"
+          /></label>
+          <label
+            >Mavzu<input name="subject" required placeholder="Xabar mavzusi"
+          /></label>
+          <label
+            >Xabar<textarea
+              rows="4"
+              required
+              placeholder="Xabaringizni yozing..."
+            ></textarea>
+          </label>
+          <button class="btn">Yuborish</button>
+          <p id="status" role="status"></p>
+        </form>
+        <section class="card links">
+          <h2>Ijtimoiy tarmoqlar</h2>
+          <a
+            href="https://instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          ><a href="https://t.me/" target="_blank" rel="noopener noreferrer"
+            >Telegram</a
+          ><a
+            href="https://youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >YouTube</a
+          ><a
+            href="https://linkedin.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </section>
+      </div>
+      <p class="card soft center accent">
+        Savollaringiz yoki takliflaringiz bo'lsa, men bilan bemalol
+        bog'lanishingiz mumkin!
+      </p>
+    </main>
+    <footer>
+      <strong>Ibrat Portfolio</strong>
+      <p>© 2026 Portfolio. Barcha huquqlar himoyalangan.</p>
+      <p>
+        <a href="#top">Maxfiylik siyosati</a>
+        <a href="#top">Xizmat ko'rsatish shartlari</a>
+      </p>
+    </footer>
+  </body>
+</html>

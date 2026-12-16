@@ -5,6 +5,13 @@ $("#menu").addEventListener("click", () => {
   $("#menu").setAttribute("aria-expanded", open);
 });
 
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && $("nav").classList.contains("open")) {
+    $("nav").classList.remove("open");
+    $("#menu").setAttribute("aria-expanded", "false");
+  }
+});
+
 if ($("#value")) {
   let count = 0;
   const set = (n) => {
@@ -28,7 +35,13 @@ if ($("#text")) {
 if ($("#form")) {
   $("#form").onsubmit = (e) => {
     e.preventDefault();
-    $("#status").textContent =
-      "Forma hali serverga ulanmagan, xabar yuborilmadi.";
+    const data = new FormData(e.currentTarget);
+    const subject = encodeURIComponent(data.get("subject") || "Portfolio orqali xabar");
+    const body = encodeURIComponent(
+      `Ism: ${data.get("name")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`,
+    );
+    $("#status").textContent = "Pochta ilovangiz ochilmoqda...";
+    window.location.href =
+      `mailto:ibratabdusalomov3@gmail.com?subject=${subject}&body=${body}`;
   };
 }

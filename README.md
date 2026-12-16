@@ -15,8 +15,4 @@ HTML5, CSS3, vanilla JavaScript, Vite, ESLint, Git va GitHub.
 
 ## Jonli demo
 
-(Netlify havolasini shu yerga yozing)
-
-## Screenshot
-
-![Bosh sahifa](assets/images/screenshot.png)
+Demo havolasini Netlify yoki GitHub Pages saytini deploy qilganingizdan keyin qo‘shing.

@@ -15,4 +15,18 @@ HTML5, CSS3, vanilla JavaScript, Vite, ESLint, Git va GitHub.
 
 ## Jonli demo
 
-Demo havolasini Netlify yoki GitHub Pages saytini deploy qilganingizdan keyin qo‘shing.
+[Saytni Netlify’da ochish](https://personal-portfolio-8lup.netlify.app)
+
+## Loyihadagi sahifalar
+
+### Asosiy sahifa
+
+![Asosiy sahifa](assets/images/home.png)
+
+### Men haqimda sahifasi
+
+![Men haqimda sahifasi](assets/images/about.png)
+
+### Kontakt sahifasi
+
+![Kontakt sahifasi](assets/images/contact.png)
